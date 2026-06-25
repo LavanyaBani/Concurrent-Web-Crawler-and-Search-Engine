@@ -35,7 +35,7 @@ This project implements the core components of a search engine from scratch:
 - 📈 Relevance-Based Ranking
 
 The crawler explores webpages using **Breadth-First Search (BFS)** while multiple worker threads fetch and process pages concurrently. Crawled documents are indexed into a searchable inverted index, enabling fast keyword-based retrieval.
----
+
 ## ✨ Features
 
 ### 🌐 Concurrent Web Crawling
