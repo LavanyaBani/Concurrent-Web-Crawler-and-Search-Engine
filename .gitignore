@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Generated crawl data
+data/documents.json
+data/inverted_index.json
+
+# Logs
+*.log
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
